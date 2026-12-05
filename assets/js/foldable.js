@@ -91,20 +91,49 @@
 
   function boot() {
     var root = document.querySelector('.markdown-body');
-    if (!root) return;
+    if (!root) {
+      console.info('[折叠框] 未找到 .markdown-body');
+      return;
+    }
+
+    // 诊断：统计文档里有多少个标记段落
+    var ps = root.querySelectorAll('p');
+    var found = 0;
+    for (var i = 0; i < ps.length; i++) {
+      if (/^:{3,}/.test(ps[i].textContent.trim())) found++;
+    }
+    console.info('[折叠框] 启动，标记段落数：' + found);
 
     try {
-      for (var k = 0; k < 3; k++) {
+      var total = 0;
+      for (var k = 0; k < 5; k++) {
         if (!processOnce(root)) break;
+        total++;
       }
+      var made = root.querySelectorAll('details.lg-callout').length;
+      console.info('[折叠框] 完成，生成：' + made + ' 个折叠框');
     } catch (err) {
       console.warn('[折叠框] 解析中止：', err);
     }
   }
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', boot, { once: true });
-  } else {
-    boot();
+  // 等到 load（所有资源加载完，包括 Mermaid / MathJax）之后再执行，
+  // 避免与它们的 DOM 操作打架。
+  function schedule() {
+    if (document.readyState === 'complete') {
+      boot();
+      return;
+    }
+    window.addEventListener('load', function () {
+      // 再等一帧，确保其它渲染脚本先完成
+      setTimeout(boot, 100);
+    }, { once: true });
+
+    // 兜底：如果 load 长时间未触发，1.5 秒后强制跑一次
+    setTimeout(function () {
+      if (!document.querySelector('details.lg-callout')) boot();
+    }, 1500);
   }
+
+  schedule();
 })();

@@ -1,0 +1,54 @@
+/* 折叠框 :::info[标题] */
+.markdown-body .lg-callout {
+  margin: 1.1rem 0;
+  border: 1px solid #e5e5e6;
+  border-left: 4px solid #4078f2;
+  border-radius: 6px;
+  background: #f7f9ff;
+  overflow: hidden;
+}
+
+.markdown-body .lg-callout > summary {
+  display: block;
+  padding: 0.62rem 0.95rem;
+  cursor: pointer;
+  font-size: 14px;
+  color: #2c5fd0;
+  background: #eef3ff;
+  border-bottom: 1px solid #e5e5e6;
+  list-style: none;
+}
+
+.markdown-body .lg-callout > summary::-webkit-details-marker {
+  display: none;
+}
+
+.markdown-body .lg-callout > summary::before {
+  content: '▸';
+  display: inline-block;
+  margin-right: 0.45rem;
+  color: #9aa0a6;
+  transition: transform 0.15s;
+}
+
+.markdown-body .lg-callout[open] > summary::before {
+  transform: rotate(90deg);
+}
+
+.markdown-body .lg-callout .lg-title {
+  font-weight: 600;
+}
+
+.markdown-body .lg-callout > .lg-body {
+  padding: 0.85rem 1rem;
+  font-size: 14px;
+  background: #fff;
+}
+
+.markdown-body .lg-callout > .lg-body > *:first-child {
+  margin-top: 0;
+}
+
+.markdown-body .lg-callout > .lg-body > *:last-child {
+  margin-bottom: 0;
+}

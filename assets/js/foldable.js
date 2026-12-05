@@ -24,10 +24,18 @@
 
   // 支持的类型与默认标题
   var TYPES = {
-    info: { label: '提示', icon: 'i' },
-    success: { label: '成功', icon: '✓' },
-    warning: { label: '警告', icon: '!' },
-    error: { label: '错误', icon: '×' }
+    info: { label: '提示' },
+    success: { label: '成功' },
+    warning: { label: '警告' },
+    error: { label: '错误' }
+  };
+
+  // 内联 SVG 图标（currentColor 随主题走）
+  var ICONS = {
+    info: '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 11v6"/><circle cx="12" cy="7.2" r="1.15" fill="currentColor" stroke="none"/></svg>',
+    success: '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg>',
+    warning: '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 6v7"/><circle cx="12" cy="17.2" r="1.15" fill="currentColor" stroke="none"/></svg>',
+    error: '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg>'
   };
 
   function markerOf(p) {
@@ -58,11 +66,11 @@
 
     var summary = document.createElement('summary');
 
-    // 圆形图标
+    // 圆形图标（内联 SVG）
     var icon = document.createElement('span');
     icon.className = 'lg-icon';
     icon.setAttribute('aria-hidden', 'true');
-    icon.textContent = meta.icon;
+    icon.innerHTML = ICONS[method.type] || ICONS.info;
     summary.appendChild(icon);
 
     var span = document.createElement('span');

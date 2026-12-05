@@ -79,28 +79,6 @@
     stroke: #1e40af !important;
   }
 
-  .markdown-body details.collapsible-code {
-    margin: 1rem 0;
-    overflow: hidden;
-    border: 1px solid #d8dee8;
-  }
-
-  .markdown-body details.collapsible-code > summary {
-    padding: 0.65rem 1rem;
-    cursor: pointer;
-    color: #334155;
-    background: #f1f5f9;
-    font-weight: 600;
-  }
-
-  .markdown-body details.collapsible-code[open] > summary {
-    border-bottom: 1px solid #d8dee8;
-  }
-
-  .markdown-body details.collapsible-code pre {
-    margin: 0;
-  }
-
   /* 代码高亮配色（Atom One Light） */
   .markdown-body .highlighter-rouge .highlight,
   .markdown-body pre.highlight {
@@ -261,9 +239,6 @@
   });
 </script>
 
-<!-- 只负责折叠 C++ 代码块 -->
-<script src="{{ '/assets/js/collapsible-code.js' | relative_url }}" defer></script>
-
 <!-- :::info[标题] 折叠框 -->
-<link rel="stylesheet" href="{{ '/assets/css/foldable.css?v=2' | relative_url }}">
-<script src="{{ '/assets/js/foldable.js?v=2' | relative_url }}" defer></script>
+<link rel="stylesheet" href="{{ '/assets/css/foldable.css?v=3' | relative_url }}">
+<script src="{{ '/assets/js/foldable.js?v=3' | relative_url }}" defer></script>

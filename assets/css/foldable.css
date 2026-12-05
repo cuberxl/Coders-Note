@@ -55,10 +55,13 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 13px;
-  font-weight: 700;
-  line-height: 1;
   color: #fff;
+}
+
+.markdown-body .lg-callout .lg-icon svg {
+  display: block;
+  width: 14px;
+  height: 14px;
 }
 
 .markdown-body .lg-callout .lg-title {

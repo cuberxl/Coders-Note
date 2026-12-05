@@ -10,24 +10,21 @@
 
 ---
 
-#### $\S$ 测试一：只有文字
+#### $\S$ 测试：标准写法
 
-<details class="lg-callout lg-info" open>
+<details class="lg-callout lg-info">
 <summary>提示框</summary>
-<div class="lg-body">
 
-这是一条普通提示。**加粗**、`行内代码`、[链接](https://cuberxl.github.io/Coders-Note/) 都应该正常。
+正文段落。**加粗**、`行内代码`、[链接](https://cuberxl.github.io/Coders-Note/)。
 
-</div>
 </details>
 
 ---
 
-#### $\S$ 测试二：包含公式
+#### $\S$ 测试：含公式
 
 <details class="lg-callout lg-success">
-<summary>公式也能渲染</summary>
-<div class="lg-body">
+<summary>公式</summary>
 
 设 $f[i]$ 表示前 $i$ 个数的最大和，则
 
@@ -37,16 +34,14 @@ $$
 
 这里的 $a[i]$ 是第 $i$ 个数。
 
-</div>
 </details>
 
 ---
 
-#### $\S$ 测试三：包含代码块
+#### $\S$ 测试：含代码
 
 <details class="lg-callout lg-warning">
-<summary>代码块</summary>
-<div class="lg-body">
+<summary>代码</summary>
 
 ```cpp
 int main() {
@@ -55,26 +50,10 @@ int main() {
 }
 ```
 
-</div>
-</details>
-
----
-
-#### $\S$ 测试四：包含列表
-
-<details class="lg-callout lg-error">
-<summary>列表</summary>
-<div class="lg-body">
-
-- 第一项
-- 第二项
-  - 嵌套项
-
-</div>
 </details>
 
 ---
 
 #### $\S$ 结论
 
-如果上面四个框都正常显示、内容也正常渲染，说明这条路可行。
+如果四个框都正常显示，说明「HTML 块 + 空行」这条路径可行。

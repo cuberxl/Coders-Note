@@ -19,14 +19,29 @@
 (function () {
   'use strict';
 
-  var MARKER = /^(:{3,})\s*([a-zA-Z]+)\s*(?:\[([^\]]*)\])?\s*$/;
-  var CLOSE = /^(:{3,})\s*$/;
+  var MARKER = /^(:{3,})\s*([a-zA-Z]+)\s*(?:\[([^\]]*)\])?(\{[^}]*\})?\s*$/;
+  var CLOSE = /^(:{3,})$/;
+
+  // 支持的类型与默认标题
+  var TYPES = {
+    info: { label: '提示', icon: 'i' },
+    success: { label: '成功', icon: '✓' },
+    warning: { label: '警告', icon: '!' },
+    error: { label: '错误', icon: '×' }
+  };
 
   function markerOf(p) {
     if (!p || p.nodeType !== 1 || p.tagName !== 'P') return null;
     var m = p.textContent.trim().match(MARKER);
     if (!m) return null;
-    return { colons: m[1].length, type: m[2].toLowerCase(), title: m[3] || '' };
+    var type = m[2].toLowerCase();
+    if (!TYPES[type]) return null;
+    return {
+      colons: m[1].length,
+      type: type,
+      title: m[3] || '',
+      flags: m[4] || ''
+    };
   }
 
   function isClose(p) {
@@ -34,15 +49,27 @@
     return CLOSE.test(p.textContent.trim());
   }
 
-  function buildCallout(title, nodes) {
+  function buildCallout(method, nodes) {
+    var meta = TYPES[method.type] || TYPES.info;
+
     var details = document.createElement('details');
-    details.className = 'lg-callout lg-info';
+    details.className = 'lg-callout lg-' + method.type;
+    if (/\bopen\b/i.test(method.flags)) details.open = true;
 
     var summary = document.createElement('summary');
+
+    // 圆形图标
+    var icon = document.createElement('span');
+    icon.className = 'lg-icon';
+    icon.setAttribute('aria-hidden', 'true');
+    icon.textContent = meta.icon;
+    summary.appendChild(icon);
+
     var span = document.createElement('span');
     span.className = 'lg-title';
-    span.textContent = title || '提示';
+    span.textContent = method.title || meta.label;
     summary.appendChild(span);
+
     details.appendChild(summary);
 
     var body = document.createElement('div');
@@ -65,7 +92,7 @@
     for (var i = 0; i < children.length; i++) {
       var start = children[i];
       var mk = markerOf(start);
-      if (!mk || mk.type !== 'info') continue;
+      if (!mk) continue;
 
       var collected = [];
       var endNode = null;
@@ -79,7 +106,7 @@
 
       if (!endNode) continue;
 
-      var callout = buildCallout(mk.title, collected);
+      var callout = buildCallout(mk, collected);
       start.parentNode.insertBefore(callout, start);
       start.parentNode.removeChild(start);
       endNode.parentNode.removeChild(endNode);

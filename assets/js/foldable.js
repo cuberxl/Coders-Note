@@ -1,44 +1,37 @@
 /**
- * 极简折叠框解析器
+ * 折叠框解析器
  *
- * 只支持：:::info[标题]  ...  :::
- * 原则：只移动节点，绝不整体重写 innerHTML，保证 MathJax 渲染结果不被破坏。
+ * 约定写法（标记独立成段，前后留空行）：
  *
- * 处理流程：
- *   1. 遍历 .markdown-body 的直接子元素
- *   2. 找到文本为 ":::info[标题]" 的 <p>
- *   3. 向后收集兄弟节点，直到遇到文本为 ":::" 的 <p>
- *   4. 把这些节点用 appendChild 移进 <details>
- *   5. 整体插回原位置
+ *   :::info[标题]
+ *
+ *   正文
+ *
+ *   :::
+ *
+ * kramdown 会渲染成：
+ *   <p>:::info[标题]</p>
+ *   <p>正文</p>
+ *   <p>:::</p>
+ *
+ * 原则：只移动节点，绝不整体重写 innerHTML，保护 MathJax 渲染结果。
  */
 (function () {
   'use strict';
 
-  // 匹配合法标记；返回 { type, title } 或 null
-  function parseMarker(text) {
-    var m = text.trim().match(/^(:{3,})\s*([a-zA-Z]+)\s*(?:\[([^\]]*)\])?\s*$/);
+  var MARKER = /^(:{3,})\s*([a-zA-Z]+)\s*(?:\[([^\]]*)\])?\s*$/;
+  var CLOSE = /^(:{3,})\s*$/;
+
+  function markerOf(p) {
+    if (!p || p.nodeType !== 1 || p.tagName !== 'P') return null;
+    var m = p.textContent.trim().match(MARKER);
     if (!m) return null;
-    return {
-      colons: m[1].length,
-      type: m[2].toLowerCase(),
-      title: m[3] || ''
-    };
+    return { colons: m[1].length, type: m[2].toLowerCase(), title: m[3] || '' };
   }
 
-  function isCloseMarker(text) {
-    var m = text.trim().match(/^(:{3,})$/);
-    return m ? m[1].length : 0;
-  }
-
-  // 只处理最简单的 <p> 包裹：<p>:::info[标题]</p>
-  function isMarkerParagraph(node) {
-    if (!node || node.nodeType !== 1 || node.tagName !== 'P') return null;
-    return parseMarker(node.textContent);
-  }
-
-  function isCloseParagraph(node, colons) {
-    if (!node || node.nodeType !== 1 || node.tagName !== 'P') return false;
-    return isCloseMarker(node.textContent) === colons;
+  function isClose(p) {
+    if (!p || p.nodeType !== 1 || p.tagName !== 'P') return false;
+    return CLOSE.test(p.textContent.trim());
   }
 
   function buildCallout(title, nodes) {
@@ -55,7 +48,7 @@
     var body = document.createElement('div');
     body.className = 'lg-body';
 
-    // appendChild 是「移动」，不是复制——节点和它的子内容（含已渲染的公式）都会保留
+    // appendChild 是移动，节点及其子内容（含已渲染公式）原样保留
     nodes.forEach(function (n) {
       if (n.parentNode) body.appendChild(n);
     });
@@ -66,38 +59,29 @@
 
   function processOnce(root) {
     var changed = false;
-
-    // 只遍历直接子元素，不递归，避免误伤嵌套结构
-    var children = Array.prototype.slice.call(root.children);
+    var children = root.children.slice();
 
     for (var i = 0; i < children.length; i++) {
       var start = children[i];
-      var marker = isMarkerParagraph(start);
-      if (!marker || marker.type !== 'info') continue;
+      var mk = markerOf(start);
+      if (!mk || mk.type !== 'info') continue;
 
-      // 向后收集，直到闭合
       var collected = [];
       var endNode = null;
       var cursor = start.nextElementSibling;
 
       while (cursor) {
-        if (isCloseParagraph(cursor, marker.colons)) {
-          endNode = cursor;
-          break;
-        }
+        if (isClose(cursor)) { endNode = cursor; break; }
         collected.push(cursor);
         cursor = cursor.nextElementSibling;
       }
 
-      if (!endNode) continue; // 没闭合，跳过
+      if (!endNode) continue;
 
-      // 构建并插入
-      var callout = buildCallout(marker.title, collected);
+      var callout = buildCallout(mk.title, collected);
       start.parentNode.insertBefore(callout, start);
-
-      // 移除标记段落
-      if (start.parentNode) start.parentNode.removeChild(start);
-      if (endNode.parentNode) endNode.parentNode.removeChild(endNode);
+      start.parentNode.removeChild(start);
+      endNode.parentNode.removeChild(endNode);
 
       changed = true;
     }
@@ -110,12 +94,10 @@
     if (!root) return;
 
     try {
-      // 最多处理 3 轮（为将来支持嵌套留余量）
       for (var k = 0; k < 3; k++) {
         if (!processOnce(root)) break;
       }
     } catch (err) {
-      // 任何异常都不影响页面，保持原样
       console.warn('[折叠框] 解析中止：', err);
     }
   }

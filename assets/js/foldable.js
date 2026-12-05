@@ -59,7 +59,8 @@
 
   function processOnce(root) {
     var changed = false;
-    var children = root.children.slice();
+    // Element.children 是 HTMLCollection，没有 slice，必须先转成数组
+    var children = Array.prototype.slice.call(root.children);
 
     for (var i = 0; i < children.length; i++) {
       var start = children[i];

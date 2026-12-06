@@ -10,6 +10,8 @@
 
 #### test
 
+:::success[模板：test]
+
 ```cpp
 inline int read()
 {
@@ -17,3 +19,5 @@ inline int read()
     return x;
 }
 ```
+
+:::

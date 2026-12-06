@@ -65,34 +65,31 @@
   }
 
   // ---- 从收集到的节点里切分出标签页 ----
-  // 返回 [{ name, nodes }] 或 null（没有标签）
+  // 返回 { tabs: [{name, nodes}], loose: [...] } 或 null（没有标签）
+  // loose = 第一个标签之前的散内容
   function extractTabs(nodes) {
     var tabs = [];
+    var loose = [];
     var current = null;
+    var seenTab = false;
 
     for (var i = 0; i < nodes.length; i++) {
       var n = nodes[i];
       var name = tabName(n);
 
       if (name) {
-        current = { name: name, nodes: [] };
+        seenTab = true;
+        current = { name: name, nodes: [], labelNode: n };
         tabs.push(current);
         continue;
       }
 
       if (current) current.nodes.push(n);
-      else {
-        // 标签之前的散内容，归入无名分组
-        if (!tabs.length) tabs.push({ name: null, nodes: [] });
-        tabs[tabs.length - 1].nodes.push(n);
-      }
+      else if (!seenTab) loose.push(n);
     }
 
-    // 至少要有一个具名标签
-    var named = tabs.filter(function (t) { return t.name; });
-    if (named.length === 0) return null;
-
-    return tabs.filter(function (t) { return t.nodes.length > 0 || t.name; });
+    if (tabs.length === 0) return null;
+    return { tabs: tabs, loose: loose };
   }
 
   function buildTabs(tabs) {
@@ -109,8 +106,6 @@
     var buttons = [];
 
     tabs.forEach(function (tab, idx) {
-      if (!tab.name) return;
-
       var btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'lg-tab';
@@ -122,9 +117,15 @@
       panel.className = 'lg-tabpanel';
       if (idx !== 0) panel.hidden = true;
 
+      // 把该标签下的内容节点移进面板（移动，不是复制）
       tab.nodes.forEach(function (n) {
         if (n.parentNode) panel.appendChild(n);
       });
+
+      // 标签段落本身也要移除：它不在 nodes 里，需要单独清理
+      if (tab.labelNode && tab.labelNode.parentNode) {
+        tab.labelNode.parentNode.removeChild(tab.labelNode);
+      }
 
       btn.addEventListener('click', function () {
         buttons.forEach(function (b) {
@@ -175,9 +176,14 @@
     var body = document.createElement('div');
     body.className = 'lg-body';
 
-    var tabs = extractTabs(nodes);
-    if (tabs && tabs.filter(function (t) { return t.name; }).length > 1) {
-      body.appendChild(buildTabs(tabs));
+    var extracted = extractTabs(nodes);
+
+    if (extracted && extracted.tabs.length > 1) {
+      // 标签之前的散内容先放进去
+      extracted.loose.forEach(function (n) {
+        if (n.parentNode) body.appendChild(n);
+      });
+      body.appendChild(buildTabs(extracted.tabs));
     } else {
       nodes.forEach(function (n) {
         if (n.parentNode) body.appendChild(n);

@@ -134,3 +134,57 @@
 .markdown-body .lg-callout.lg-error .lg-icon {
   background: #eb5757;
 }
+
+/* ============================================================
+   标签页（同一个折叠框内多个代码版本）
+   ============================================================ */
+
+.markdown-body .lg-tabs {
+  margin: 0.2rem 0;
+}
+
+.markdown-body .lg-tabbar {
+  display: flex;
+  gap: 1.4rem;
+  padding: 0 0.2rem;
+  border-bottom: 1px solid #e5e5e6;
+  margin-bottom: 0.7rem;
+}
+
+.markdown-body .lg-tab {
+  appearance: none;
+  border: 0;
+  background: none;
+  padding: 0.45rem 0.1rem;
+  margin-bottom: -1px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #6b7280;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.markdown-body .lg-tab:hover {
+  color: #374151;
+}
+
+.markdown-body .lg-tab.is-active {
+  color: #111827;
+  border-bottom-color: #111827;
+}
+
+.markdown-body .lg-tab:focus-visible {
+  outline: 2px solid #2f80ed;
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+.markdown-body .lg-tabpanel > *:first-child {
+  margin-top: 0;
+}
+
+.markdown-body .lg-tabpanel > *:last-child {
+  margin-bottom: 0;
+}
+

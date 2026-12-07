@@ -14,7 +14,7 @@
 
 ---
 
-#### 📖 笔记目录
+#### 笔记目录
 
 | 编号 | 简介 |
 | :--- | :--- |
@@ -76,7 +76,7 @@ flowchart LR
 
 - **3 数据结构**
   - [3B. 数据结构](https://cuberxl.github.io/Coders-Note/3B-数据结构/)
-  - [3P. 数据结构进阶](https://cuberxl.github.io/Coders-Note/3P*-数据结构进阶/)
+  - [3P. 数据结构进阶](https://cuberxl.github.io/Coders-Note/3P-数据结构进阶/)
 
 - **4 搜索**
   - [4B 搜索](https://cuberxl.github.io/Coders-Note/4B-搜索/)
@@ -84,11 +84,11 @@ flowchart LR
 
 - **5 图论**
   - [5B. 图论](https://cuberxl.github.io/Coders-Note/5B-图论/)
-  - [5P. 图论进阶](https://cuberxl.github.io/Coders-Note/5P*-图论进阶/)
+  - [5P. 图论进阶](https://cuberxl.github.io/Coders-Note/5P-图论进阶/)
 
 - **6 动态规划**
   - [6B. 动态规划](https://cuberxl.github.io/Coders-Note/6B-动态规划/)
-  - [6P. 动态规划进阶](https://cuberxl.github.io/Coders-Note/6P*-动态规划进阶/)
+  - [6P. 动态规划进阶](https://cuberxl.github.io/Coders-Note/6P-动态规划进阶/)
 
 - **7 贪心**
   - [7B. 贪心](https://cuberxl.github.io/Coders-Note/7B-贪心/)
@@ -109,6 +109,6 @@ flowchart LR
 >
 > *参考资料：AcWing 算法基础课 / 《算法竞赛进阶指南》 / OI Wiki*
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTEyNTY2MzA0ODcsMTM3Mzk1MzI3NSwyMD
-g3NjgzMzU1XX0=
+eyJoaXN0b3J5IjpbMTMzNDI2NzY3NiwxMzczOTUzMjc1LDIwOD
+c2ODMzNTVdfQ==
 -->

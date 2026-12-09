@@ -1,4 +1,4 @@
-## 最短路算法拓展
+## 最短路算法
 #### *Extensions of Shortest Path Algorithms*
 
 ---
@@ -40,10 +40,10 @@ flowchart LR
 
 #### $\S$ 跳转链接
 
-- [5P.1.1 单源最短路](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.1-最短路算法拓展/5P.1.1-单源最短路/)
-- [5P.1.2 Floyd算法拓展](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.1-最短路算法拓展/5P.1.2-Floyd算法拓展)
-- [5P.1.3 负环](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.1-最短路算法拓展/5P.1.3-负环)
-- [5P.1.4 差分约束](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.1-最短路算法拓展/5P.1.4-差分约束)
+- [5P.1.1 单源最短路](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.1-最短路算法/5P.1.1-单源最短路/)
+- [5P.1.2 Floyd算法拓展](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.1-最短路算法/5P.1.2-Floyd算法拓展)
+- [5P.1.3 负环](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.1-最短路算法/5P.1.3-负环)
+- [5P.1.4 差分约束](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.1-最短路算法/5P.1.4-差分约束)
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbMTA1MDA5MDM4Ml19
 -->

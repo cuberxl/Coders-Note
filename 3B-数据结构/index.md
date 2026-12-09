@@ -46,8 +46,8 @@ flowchart LR
 #### $\S$ 跳转链接
 
 - [3B.1 单链表、双链表](https://cuberxl.github.io/Coders-Note/3B-数据结构/3B.1-单链表、双链表)
-- [3B.2 栈与表达式](https://cuberxl.github.io/Coders-Note/3B-数据结构/3B.2-栈与表达式)
-- [3B.3 单调栈、单调队列](https://cuberxl.github.io/Coders-Note/3B-数据结构/3B.3-单调栈、单调队列)
+- [3B.2 栈](https://cuberxl.github.io/Coders-Note/3B-数据结构/3B.2-栈)
+- [3B.3 队列](https://cuberxl.github.io/Coders-Note/3B-数据结构/3B.3-队列)
 - [3B.4 KMP模式匹配](https://cuberxl.github.io/Coders-Note/3B-数据结构/3B.4-KMP模式匹配)
 - [3B.5 Trie树](https://cuberxl.github.io/Coders-Note/3B-数据结构/3B.5-Trie树)
 - [3B.6 堆](https://cuberxl.github.io/Coders-Note/3B-数据结构/3B.6-堆)

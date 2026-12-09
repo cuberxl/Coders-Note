@@ -41,7 +41,7 @@ flowchart LR
 
 #### $\S$ 跳转链接
 
-- [5P.2.1 树的重心](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.2-树上问题/5P.2.1-树的重心)
-- [5P.2.2 树的直径](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.2-树上问题/5P.2.2-树的直径)
-- [5P.2.3 最近公共祖先](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.2-树上问题/5P.2.3-最近公共祖先/)
-- [5P.2.4 树上差分](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.2-树上问题/5P.2.4-树上差分)
+- [5P.3.1 树的重心](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.3-树上问题/5P.3.1-树的重心)
+- [5P.3.2 树的直径](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.3-树上问题/5P.3.2-树的直径)
+- [5P.3.3 最近公共祖先](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.3-树上问题/5P.3.3-最近公共祖先/)
+- [5P.3.4 树上差分](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.3-树上问题/5P.3.4-树上差分)

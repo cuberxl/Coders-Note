@@ -100,7 +100,7 @@ flowchart LR
 
 #### 其他信息
 
-- [数据统计页](https://cuberxl.github.io/Coders-Note/stats)
+- [数据统计页](https://cuberxl.github.io/Coders-Note/stats.html)
 
 ---
 > 笔记作者：cuberxl

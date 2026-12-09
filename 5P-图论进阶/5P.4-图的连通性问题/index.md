@@ -42,9 +42,9 @@ flowchart LR
 
 #### $\S$ 跳转链接
 
-- [5P.3.1 强连通分量](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.3-图的连通性问题/5P.3.1-强连通分量)
-- [5P.3.2 割点与桥](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.3-图的连通性问题/5P.3.2-割点与桥)
-- [5P.3.3 边双连通分量](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.3-图的连通性问题/5P.3.3-边双连通分量)
-- [5P.3.4 点双连通分量](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.3-图的连通性问题/5P.3.4-点双连通分量)
-- [5P.3.5 Tarjan缩点的应用](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.3-图的连通性问题/5P.3.5-Tarjan缩点的应用)
-- [5P.3.6 2-SAT问题](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.3-图的连通性问题/5P.3.6-2-SAT问题)
+- [5P.4.1 强连通分量](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.4-图的连通性问题/5P.4.1-强连通分量)
+- [5P.4.2 割点与桥](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.4-图的连通性问题/5P.4.2-割点与桥)
+- [5P.4.3 边双连通分量](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.4-图的连通性问题/5P.4.3-边双连通分量)
+- [5P.4.4 点双连通分量](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.4-图的连通性问题/5P.4.4-点双连通分量)
+- [5P.4.5 Tarjan缩点的应用](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.4-图的连通性问题/5P.4.5-Tarjan缩点的应用)
+- [5P.4.6 2-SAT问题](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.4-图的连通性问题/5P.4.6-2-SAT问题)

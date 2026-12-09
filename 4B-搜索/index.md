@@ -20,6 +20,14 @@
 
 ---
 
+#### $\S$ 跳转链接
+
+- [4B.1 深度优先搜索 DFS](https://cuberxl.github.io/Coders-Note/4B-搜索/4B.1-深度优先搜索DFS)
+- [4B.2 广度优先搜索 BFS](https://cuberxl.github.io/Coders-Note/4B-搜索/4B.2-广度优先搜索BFS)
+
+
+---
+
 #### $\S$ 章节结构
 
 ```mermaid
@@ -28,10 +36,3 @@ flowchart LR
     R --> N1(["4B.1 深度优先搜索 DFS"])
     R --> N2(["4B.2 广度优先搜索 BFS"])
 ```
-
----
-
-#### $\S$ 跳转链接
-
-- [4B.1 深度优先搜索 DFS](https://cuberxl.github.io/Coders-Note/4B-搜索/4B.1-深度优先搜索DFS)
-- [4B.2 广度优先搜索 BFS](https://cuberxl.github.io/Coders-Note/4B-搜索/4B.2-广度优先搜索BFS)

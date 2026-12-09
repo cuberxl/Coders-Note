@@ -19,6 +19,14 @@
 
 ---
 
+#### $\S$ 跳转链接
+
+- [5P.2.1 最小生成树的应用](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.2-最小生成树算法/5P.2.1-最小生成树的应用)
+- [5P.2.1 最小生成树拓展](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.2-最小生成树算法/5P.2.1-最小生成树拓展)
+
+
+---
+
 #### $\S$ 章节结构
 
 ```mermaid
@@ -26,10 +34,3 @@ flowchart LR
     R(["最小生成树算法"])
     R --> N1(["5P.2.1 最小生成树的应用"])
 ```
-
----
-
-#### $\S$ 跳转链接
-
-- [5P.2.1 最小生成树的应用](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.2-最小生成树算法/5P.2.1-最小生成树的应用)
-- [5P.2.1 最小生成树拓展](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.2-最小生成树算法/5P.2.1-最小生成树拓展)

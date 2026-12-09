@@ -21,6 +21,15 @@
 
 ---
 
+#### $\S$ 跳转链接
+
+- [3P.1 并查集](https://cuberxl.github.io/Coders-Note/3P-数据结构进阶/3P.1-并查集)
+- [3P.2 树状数组](https://cuberxl.github.io/Coders-Note/3P-数据结构进阶/3P.2-树状数组)
+- [3P.3 线段树](https://cuberxl.github.io/Coders-Note/3P-数据结构进阶/3P.3-线段树)
+
+
+---
+
 #### $\S$ 章节结构
 
 ```mermaid
@@ -30,11 +39,3 @@ flowchart LR
     R --> N2(["3P.2 树状数组"])
     R --> N3(["3P.3 线段树"])
 ```
-
----
-
-#### $\S$ 跳转链接
-
-- [3P.1 并查集](https://cuberxl.github.io/Coders-Note/3P-数据结构进阶/3P.1-并查集)
-- [3P.2 树状数组](https://cuberxl.github.io/Coders-Note/3P-数据结构进阶/3P.2-树状数组)
-- [3P.3 线段树](https://cuberxl.github.io/Coders-Note/3P-数据结构进阶/3P.3-线段树)

@@ -25,6 +25,19 @@
 
 ---
 
+#### $\S$ 跳转链接
+
+- [8B.1.1 质数](https://cuberxl.github.io/Coders-Note/8B-数学/8B.1-初等数论/8B.1.1-质数)
+- [8B.1.2 约数](https://cuberxl.github.io/Coders-Note/8B-数学/8B.1-初等数论/8B.1.2-约数)
+- [8B.1.3 欧拉函数](https://cuberxl.github.io/Coders-Note/8B-数学/8B.1-初等数论/8B.1.3-欧拉函数)
+- [8B.1.4 同余](https://cuberxl.github.io/Coders-Note/8B-数学/8B.1-初等数论/8B.1.4-同余)
+- [8B.1.5 快速幂](https://cuberxl.github.io/Coders-Note/8B-数学/8B.1-初等数论/8B.1.5-快速幂)
+- [8B.1.6 扩展欧几里得算法](https://cuberxl.github.io/Coders-Note/8B-数学/8B.1-初等数论/8B.1.6-扩展欧几里得算法)
+- [8B.1.7 中国剩余定理](https://cuberxl.github.io/Coders-Note/8B-数学/8B.1-初等数论/8B.1.7-中国剩余定理)
+
+
+---
+
 #### $\S$ 章节结构
 
 ```mermaid
@@ -38,15 +51,3 @@ flowchart LR
     R --> N6(["8B.1.6 扩展欧几里得算法"])
     R --> N7(["8B.1.7 中国剩余定理"])
 ```
-
----
-
-#### $\S$ 跳转链接
-
-- [8B.1.1 质数](https://cuberxl.github.io/Coders-Note/8B-数学/8B.1-初等数论/8B.1.1-质数)
-- [8B.1.2 约数](https://cuberxl.github.io/Coders-Note/8B-数学/8B.1-初等数论/8B.1.2-约数)
-- [8B.1.3 欧拉函数](https://cuberxl.github.io/Coders-Note/8B-数学/8B.1-初等数论/8B.1.3-欧拉函数)
-- [8B.1.4 同余](https://cuberxl.github.io/Coders-Note/8B-数学/8B.1-初等数论/8B.1.4-同余)
-- [8B.1.5 快速幂](https://cuberxl.github.io/Coders-Note/8B-数学/8B.1-初等数论/8B.1.5-快速幂)
-- [8B.1.6 扩展欧几里得算法](https://cuberxl.github.io/Coders-Note/8B-数学/8B.1-初等数论/8B.1.6-扩展欧几里得算法)
-- [8B.1.7 中国剩余定理](https://cuberxl.github.io/Coders-Note/8B-数学/8B.1-初等数论/8B.1.7-中国剩余定理)

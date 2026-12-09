@@ -3,7 +3,7 @@ const path = require('path');
 
 const ROOT = '.';
 const OUT = 'stats.html';
-const SKIP = new Set(['.git', '.github', 'node_modules', 'assets', '_includes', '.stackedit-trash', '.noteser']);
+const SKIP = new Set(['.stackedit-trash', '.noteser', 'assets', '_includes', '0-格式', '0-附录']);
 const FENCE = String.fromCharCode(96, 96, 96);
 
 function walk(dir, base = dir, out = []) {
@@ -40,6 +40,7 @@ for (const rel of walk(ROOT)) {
     path: rel,
     chapter: rel.split('/')[0].replace(/\.md$/, '') || '(根目录)',
     title,
+    bytes: Buffer.byteLength(text, 'utf8'),
     cjk,
     words,
     total: cjk + words,
@@ -50,11 +51,11 @@ for (const rel of walk(ROOT)) {
 
 const chapters = {};
 for (const f of files) {
-  const c = chapters[f.chapter] || { chapter: f.chapter, files: 0, cjk: 0, words: 0, total: 0, code: 0, formula: 0 };
-  c.files++; c.cjk += f.cjk; c.words += f.words; c.total += f.total; c.code += f.code; c.formula += f.formula;
+  const c = chapters[f.chapter] || { chapter: f.chapter, files: 0, bytes: 0, cjk: 0, words: 0, total: 0, code: 0, formula: 0 };
+  c.files++; c.bytes += f.bytes; c.cjk += f.cjk; c.words += f.words; c.total += f.total; c.code += f.code; c.formula += f.formula;
   chapters[f.chapter] = c;
 }
-const chapterList = Object.values(chapters).sort((a, b) => b.total - a.total);
+const chapterList = Object.values(chapters).sort((a, b) => b.bytes - a.bytes);
 
 const sum = k => files.reduce((s, f) => s + f[k], 0);
 const totals = { files: files.length, cjk: sum('cjk'), words: sum('words'), total: sum('total'), code: sum('code'), formula: sum('formula') };
@@ -132,6 +133,7 @@ const html = `<!DOCTYPE html>
         <tr>
           <th data-key="title">页面</th>
           <th data-key="chapter">所属章节</th>
+          <th class="num" data-key="bytes">字节数</th>
           <th class="num" data-key="total">字数</th>
           <th class="num" data-key="cjk">中文字</th>
           <th class="num" data-key="words">英文词</th>
@@ -165,14 +167,14 @@ document.getElementById('cards').innerHTML = cards.map(([k, v, sub]) =>
   (sub ? '<small>' + sub + '</small>' : '') + '</div></div>'
 ).join('');
 
-const max = Math.max(...DATA.chapters.map(c => c.total));
+const max = Math.max(...DATA.chapters.map(c => c.bytes));
 document.getElementById('bars').innerHTML = DATA.chapters.map(c =>
   '<div class="bar-row"><div class="name" title="' + c.chapter + '">' + c.chapter + '</div>' +
-  '<div class="bar-track"><div class="bar-fill" style="width:' + (c.total / max * 100).toFixed(1) + '%"></div></div>' +
-  '<div class="num">' + fmt(c.total) + '</div></div>'
+  '<div class="bar-track"><div class="bar-fill" style="width:' + (c.bytes / max * 100).toFixed(1) + '%"></div></div>' +
+  '<div class="num">' + fmt(c.bytes) + '</div></div>'
 ).join('');
 
-let sortKey = 'total', sortAsc = false;
+let sortKey = 'bytes', sortAsc = false;
 const q = document.getElementById('q');
 const rows = document.getElementById('rows');
 const hint = document.getElementById('hint');
@@ -189,10 +191,11 @@ function render() {
   });
   rows.innerHTML = list.length ? list.map(f =>
     '<tr><td>' + f.title + '</td><td class="muted">' + f.chapter + '</td>' +
+    '<td class="num">' + fmt(f.bytes) + '</td>' +
     '<td class="num">' + fmt(f.total) + '</td><td class="num">' + fmt(f.cjk) + '</td>' +
     '<td class="num">' + fmt(f.words) + '</td><td class="num">' + fmt(f.code) + '</td>' +
     '<td class="num">' + fmt(f.formula) + '</td></tr>'
-  ).join('') : '<tr><td colspan="7" class="empty">没有匹配的页面</td></tr>';
+  ).join('') : '<tr><td colspan="8" class="empty">没有匹配的页面</td></tr>';
   hint.textContent = '共 ' + list.length + ' 篇';
 }
 

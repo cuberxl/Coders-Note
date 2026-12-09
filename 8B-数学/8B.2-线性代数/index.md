@@ -22,6 +22,16 @@
 
 ---
 
+#### $\S$ 跳转链接
+
+- [8B.2.1 行列式](https://cuberxl.github.io/Coders-Note/8B-数学/8B.2-线性代数/8B.2.1-行列式)
+- [8B.2.2 矩阵](https://cuberxl.github.io/Coders-Note/8B-数学/8B.2-线性代数/8B.2.2-矩阵)
+- [8B.2.3 高斯消元](https://cuberxl.github.io/Coders-Note/8B-数学/8B.2-线性代数/8B.2.3-高斯消元)
+- [8B.2.4 矩阵乘法及其应用](https://cuberxl.github.io/Coders-Note/8B-数学/8B.2-线性代数/8B.2.4-矩阵乘法及其应用)
+
+
+---
+
 #### $\S$ 章节结构
 
 ```mermaid
@@ -32,12 +42,3 @@ flowchart LR
     R --> N3(["8B.2.3 高斯消元"])
     R --> N4(["8B.2.4 矩阵乘法及其应用"])
 ```
-
----
-
-#### $\S$ 跳转链接
-
-- [8B.2.1 行列式](https://cuberxl.github.io/Coders-Note/8B-数学/8B.2-线性代数/8B.2.1-行列式)
-- [8B.2.2 矩阵](https://cuberxl.github.io/Coders-Note/8B-数学/8B.2-线性代数/8B.2.2-矩阵)
-- [8B.2.3 高斯消元](https://cuberxl.github.io/Coders-Note/8B-数学/8B.2-线性代数/8B.2.3-高斯消元)
-- [8B.2.4 矩阵乘法及其应用](https://cuberxl.github.io/Coders-Note/8B-数学/8B.2-线性代数/8B.2.4-矩阵乘法及其应用)

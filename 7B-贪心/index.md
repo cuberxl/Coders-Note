@@ -24,6 +24,18 @@
 
 ---
 
+#### $\S$ 跳转链接
+
+- [7B.1 区间问题](https://cuberxl.github.io/Coders-Note/7B-贪心/7B.1-区间问题)
+- [7B.2 哈夫曼树](https://cuberxl.github.io/Coders-Note/7B-贪心/7B.2-哈夫曼树)
+- [7B.3 排序不等式](https://cuberxl.github.io/Coders-Note/7B-贪心/7B.3-排序不等式)
+- [7B.4 绝对值不等式](https://cuberxl.github.io/Coders-Note/7B-贪心/7B.4-绝对值不等式)
+- [7B.5 推公式](https://cuberxl.github.io/Coders-Note/7B-贪心/7B.5-推公式)
+- [7B.6 相邻传递问题](https://cuberxl.github.io/Coders-Note/7B-贪心/7B.6-相邻传递问题)
+
+
+---
+
 #### $\S$ 章节结构
 
 ```mermaid
@@ -36,14 +48,3 @@ flowchart LR
     R --> N5(["7B.5 推公式"])
     R --> N6(["7B.6 相邻传递问题"])
 ```
-
----
-
-#### $\S$ 跳转链接
-
-- [7B.1 区间问题](https://cuberxl.github.io/Coders-Note/7B-贪心/7B.1-区间问题)
-- [7B.2 哈夫曼树](https://cuberxl.github.io/Coders-Note/7B-贪心/7B.2-哈夫曼树)
-- [7B.3 排序不等式](https://cuberxl.github.io/Coders-Note/7B-贪心/7B.3-排序不等式)
-- [7B.4 绝对值不等式](https://cuberxl.github.io/Coders-Note/7B-贪心/7B.4-绝对值不等式)
-- [7B.5 推公式](https://cuberxl.github.io/Coders-Note/7B-贪心/7B.5-推公式)
-- [7B.6 相邻传递问题](https://cuberxl.github.io/Coders-Note/7B-贪心/7B.6-相邻传递问题)

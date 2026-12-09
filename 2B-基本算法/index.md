@@ -24,6 +24,18 @@
 
 ---
 
+#### $\S$ 跳转链接
+
+- [2B.1 排序算法](https://cuberxl.github.io/Coders-Note/2B-基本算法/2B.1-排序算法)
+- [2B.2 二分查找](https://cuberxl.github.io/Coders-Note/2B-基本算法/2B.2-二分查找)
+- [2B.3 高精度算法](https://cuberxl.github.io/Coders-Note/2B-基本算法/2B.3-高精度算法)
+- [2B.4 前缀和、差分](https://cuberxl.github.io/Coders-Note/2B-基本算法/2B.4-前缀和、差分)
+- [2B.5 双指针算法](https://cuberxl.github.io/Coders-Note/2B-基本算法/2B.5-双指针算法)
+- [2B.6 离散化](https://cuberxl.github.io/Coders-Note/2B-基本算法/2B.6-离散化)
+
+
+---
+
 #### $\S$ 章节结构
 
 ```mermaid
@@ -36,14 +48,3 @@ flowchart LR
     R --> N5(["2B.5 双指针算法"])
     R --> N6(["2B.6 离散化"])
 ```
-
----
-
-#### $\S$ 跳转链接
-
-- [2B.1 排序算法](https://cuberxl.github.io/Coders-Note/2B-基本算法/2B.1-排序算法)
-- [2B.2 二分查找](https://cuberxl.github.io/Coders-Note/2B-基本算法/2B.2-二分查找)
-- [2B.3 高精度算法](https://cuberxl.github.io/Coders-Note/2B-基本算法/2B.3-高精度算法)
-- [2B.4 前缀和、差分](https://cuberxl.github.io/Coders-Note/2B-基本算法/2B.4-前缀和、差分)
-- [2B.5 双指针算法](https://cuberxl.github.io/Coders-Note/2B-基本算法/2B.5-双指针算法)
-- [2B.6 离散化](https://cuberxl.github.io/Coders-Note/2B-基本算法/2B.6-离散化)

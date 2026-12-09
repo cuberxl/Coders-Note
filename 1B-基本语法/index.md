@@ -31,6 +31,23 @@
 
 ---
 
+#### $\S$ 跳转链接
+
+- [1B.1 常用头文件](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.1-常用头文件)
+- [1B.2 运算符](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.2-运算符)
+- [1B.3 变量类型及修饰](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.3-变量类型及修饰)
+- [1B.4 输入输出及转义字符](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.4-输入输出及转义字符)
+- [1B.5 常用数学函数](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.5-常用数学函数)
+- [1B.6 常用算法函数](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.6-常用算法函数)
+- [1B.7 结构体、类、联合体](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.7-结构体、类、联合体)
+- [1B.8 指针变量](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.8-指针变量)
+- [1B.9 STL 容器](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.9-STL容器/)
+- [1B.10 位运算](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.10-位运算)
+- [1B.11 字符串流](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.11-字符串流)
+
+
+---
+
 #### $\S$ 章节结构
 
 ```mermaid
@@ -54,19 +71,3 @@ flowchart LR
     R --> N10(["1B.10 位运算"])
     R --> N11(["1B.11 字符串流"])
 ```
-
----
-
-#### $\S$ 跳转链接
-
-- [1B.1 常用头文件](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.1-常用头文件)
-- [1B.2 运算符](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.2-运算符)
-- [1B.3 变量类型及修饰](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.3-变量类型及修饰)
-- [1B.4 输入输出及转义字符](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.4-输入输出及转义字符)
-- [1B.5 常用数学函数](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.5-常用数学函数)
-- [1B.6 常用算法函数](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.6-常用算法函数)
-- [1B.7 结构体、类、联合体](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.7-结构体、类、联合体)
-- [1B.8 指针变量](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.8-指针变量)
-- [1B.9 STL 容器](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.9-STL容器/)
-- [1B.10 位运算](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.10-位运算)
-- [1B.11 字符串流](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.11-字符串流)

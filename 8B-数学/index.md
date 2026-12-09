@@ -21,6 +21,15 @@
 
 ---
 
+#### $\S$ 跳转链接
+
+- [8B.1 初等数论](https://cuberxl.github.io/Coders-Note/8B-数学/8B.1-初等数论/)
+- [8B.2 线性代数](https://cuberxl.github.io/Coders-Note/8B-数学/8B.2-线性代数/)
+- [8B.3 离散数学](https://cuberxl.github.io/Coders-Note/8B-数学/8B.3-离散数学/)
+
+
+---
+
 #### $\S$ 章节结构
 
 ```mermaid
@@ -43,11 +52,3 @@ flowchart LR
     N3 --> N3_1(["8B.3.1 组合计数"])
     N3 --> N3_2(["8B.3.2 偏序关系与偏序集"])
 ```
-
----
-
-#### $\S$ 跳转链接
-
-- [8B.1 初等数论](https://cuberxl.github.io/Coders-Note/8B-数学/8B.1-初等数论/)
-- [8B.2 线性代数](https://cuberxl.github.io/Coders-Note/8B-数学/8B.2-线性代数/)
-- [8B.3 离散数学](https://cuberxl.github.io/Coders-Note/8B-数学/8B.3-离散数学/)

@@ -22,6 +22,16 @@
 
 ---
 
+#### $\S$ 跳转链接
+
+- [5P.1 最短路算法](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.1-最短路算法/)
+- [5P.2 最小生成树算法](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.2-最小生成树算法/)
+- [5P.3 树上问题](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.3-树上问题/)
+- [5P.4 图的连通性问题](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.4-图的连通性问题/)
+
+
+---
+
 #### $\S$ 章节结构
 
 ```mermaid
@@ -46,12 +56,3 @@ flowchart LR
     N4 --> N4_5(["5P.4.5 Tarjan缩点的应用"])
     N4 --> N4_6(["5P.4.6 2-SAT问题"])
 ```
-
----
-
-#### $\S$ 跳转链接
-
-- [5P.1 最短路算法](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.1-最短路算法/)
-- [5P.2 最小生成树算法](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.2-最小生成树算法/)
-- [5P.3 树上问题](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.3-树上问题/)
-- [5P.4 图的连通性问题](https://cuberxl.github.io/Coders-Note/5P-图论进阶/5P.4-图的连通性问题/)

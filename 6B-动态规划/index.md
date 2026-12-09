@@ -26,6 +26,20 @@
 
 ---
 
+#### $\S$ 跳转链接
+
+- [6B.1 背包 DP](https://cuberxl.github.io/Coders-Note/6B-动态规划/6B.1-背包DP)
+- [6B.2 线性 DP](https://cuberxl.github.io/Coders-Note/6B-动态规划/6B.2-线性DP)
+- [6B.3 区间 DP](https://cuberxl.github.io/Coders-Note/6B-动态规划/6B.3-区间DP)
+- [6B.4 计数类 DP](https://cuberxl.github.io/Coders-Note/6B-动态规划/6B.4-计数类DP)
+- [6B.5 数位统计 DP](https://cuberxl.github.io/Coders-Note/6B-动态规划/6B.5-数位统计DP)
+- [6B.6 状态压缩 DP](https://cuberxl.github.io/Coders-Note/6B-动态规划/6B.6-状态压缩DP)
+- [6B.7 树形 DP](https://cuberxl.github.io/Coders-Note/6B-动态规划/6B.7-树形DP)
+- [6B.8 记忆化搜索](https://cuberxl.github.io/Coders-Note/6B-动态规划/6B.8-记忆化搜索)
+
+
+---
+
 #### $\S$ 章节结构
 
 ```mermaid
@@ -40,16 +54,3 @@ flowchart LR
     R --> N7(["6B.7 树形 DP"])
     R --> N8(["6B.8 记忆化搜索"])
 ```
-
----
-
-#### $\S$ 跳转链接
-
-- [6B.1 背包 DP](https://cuberxl.github.io/Coders-Note/6B-动态规划/6B.1-背包DP)
-- [6B.2 线性 DP](https://cuberxl.github.io/Coders-Note/6B-动态规划/6B.2-线性DP)
-- [6B.3 区间 DP](https://cuberxl.github.io/Coders-Note/6B-动态规划/6B.3-区间DP)
-- [6B.4 计数类 DP](https://cuberxl.github.io/Coders-Note/6B-动态规划/6B.4-计数类DP)
-- [6B.5 数位统计 DP](https://cuberxl.github.io/Coders-Note/6B-动态规划/6B.5-数位统计DP)
-- [6B.6 状态压缩 DP](https://cuberxl.github.io/Coders-Note/6B-动态规划/6B.6-状态压缩DP)
-- [6B.7 树形 DP](https://cuberxl.github.io/Coders-Note/6B-动态规划/6B.7-树形DP)
-- [6B.8 记忆化搜索](https://cuberxl.github.io/Coders-Note/6B-动态规划/6B.8-记忆化搜索)

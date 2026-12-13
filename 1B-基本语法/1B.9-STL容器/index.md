@@ -32,6 +32,7 @@
 - [1B.9.4 集合 set](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.9-STL容器/1B.9.4-集合set)
 - [1B.9.5 映射 map](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.9-STL容器/1B.9.5-映射map)
 - [1B.9.6 元组 tuple](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.9-STL容器/1B.9.6-元组tuple)
+- [1B.9.7 链表 list](https://cuberxl.github.io/Coders-Note/1B-基本语法/1B.9-STL容器/1B.9.7-链表list)
 
 
 ---

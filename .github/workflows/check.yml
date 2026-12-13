@@ -1,0 +1,32 @@
+name: check
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - '**.md'
+      - '.github/scripts/check-liquid-risk.js'
+      - '.github/workflows/check.yml'
+  pull_request:
+    paths:
+      - '**.md'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  liquid-risk:
+    name: Liquid 语法检查
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 检查代码块里的 {{ 与 {%
+        run: node .github/scripts/check-liquid-risk.js .

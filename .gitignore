@@ -1,0 +1,10 @@
+# Obsidian 配置（本地私有，不同步）
+.obsidian/
+
+# StackEdit / Noteser 残留
+.stackedit-trash/
+.noteser/
+
+# 系统文件
+.DS_Store
+Thumbs.db

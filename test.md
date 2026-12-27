@@ -8,16 +8,4 @@
 
 ---
 
-#### test
-
-:::success[模板：test]
-
-```cpp
-inline int read()
-{
-    int x = 0, c = getchar();
-    return x;
-}
-```
-
-:::
+let me check
